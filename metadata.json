@@ -1,0 +1,6 @@
+{
+  "name": "GEEPY",
+  "description": "India's Most Trusted Home Service & Technician Network offering premium AC repair, plumbing, electrical, and smart home services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
